@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Consumo do Carro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <section class="container">
+    <h1>🚗 Consumo do Carro</h1>
+
+    <label>Distância da viagem (km)</label><br>
+    <input type="number" id="distancia" min="0"><br>
+
+    <label>Consumo do carro (km/L)</label><br>
+    <input type="number" id="consumo" min="0"><br>
+
+    <label>Preço da gasolina (R$/L)</label><br>
+    <input type="number" id="gasolina" min="0"><br>
+
+    <label>Preço do etanol (R$/L)</label><br>
+    <input type="number" id="etanol" min="0"><br>
+
+    <label>Capacidade do tanque (L)</label><br>
+    <input type="number" id="tanque" min="0"><br>
+
+    <button onclick="calcular()">Calcular</button>
+    
+    <div class="result" id="resultado"></div>
+  </section>
+
+  <script src="./index.js"></script>
+</body>
+
+</html>
